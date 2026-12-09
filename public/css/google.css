@@ -1,0 +1,31 @@
+.map-container {
+    margin: 6rem auto 0;
+    max-width: 1450px;
+}
+
+.map-frame {
+    width: 100%;
+    height: 450px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-container {
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.map-frame {
+    border-radius: 16px;
+}
+
+/* Móvil */
+@media (max-width: 575px) {
+    .map-frame {
+        border-radius: 0px;
+    }
+
+    .map-container {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+}
